@@ -113,5 +113,3 @@ A production version can add:
 - User accounts
 - Cloud database using AWS RDS or Azure Database
 - Dockerized deployment
-
-That would allow notes, tasks, and progress to be saved permanently for each logged-in user.
